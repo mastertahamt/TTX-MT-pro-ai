@@ -1,0 +1,55 @@
+/* لوحة تحكم المالك طه زيات */
+.admin-container {
+    background: #0a1f14;
+    color: #eee;
+    direction: ltr;
+}
+
+.admin-header {
+    background: linear-gradient(135deg, #1e5434, #0a1f14);
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.revenue-box {
+    background: #1a3022;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.revenue-amount {
+    font-size: 48px;
+    color: #ffd700;
+    font-weight: bold;
+}
+
+.transactions-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.transactions-table th,
+.transactions-table td {
+    padding: 10px;
+    border-bottom: 1px solid #444;
+    text-align: left;
+}
+
+.badge {
+    padding: 3px 8px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.badge.completed {
+    background: #2e7d32;
+}
+
+.voice-stats {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}

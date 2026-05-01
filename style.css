@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Cairo', 'Tahoma', 'Amiri', sans-serif;
+    background: linear-gradient(135deg, #1e5434 0%, #2c7a47 100%);
+    min-height: 100vh;
+    padding: 20px;
+    direction: rtl;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+}
+
+.container.small {
+    max-width: 450px;
+}
+
+header {
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    color: #1e5434;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.user-info {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    align-items: center;
+    background: #f5f5f5;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.small-btn {
+    background: #ff4757;
+    color: white;
+    border: none;
+    padding: 5px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+label {
+    display: block;
+    margin: 15px 0 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+select, textarea, input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-size: 16px;
+    transition: 0.3s;
+    font-family: 'Cairo', 'Tahoma', sans-serif;
+}
+
+select:focus, textarea:focus, input:focus {
+    border-color: #2c7a47;
+    outline: none;
+}
+
+textarea {
+    resize: vertical;
+    font-family: 'Cairo', 'Tahoma', 'Amiri', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.stats-section {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+.stat {
+    background: #e8f5e9;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    color: #1e5434;
+}
+
+.generate-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #1e5434, #2c7a47);
+    color: white;
+    padding: 15px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 15px 0;
+}
+
+.generate-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+#audioResult {
+    margin-top: 20px;
+    padding: 15px;
+    background: #e8f5e9;
+    border-radius: 10px;
+}
+
+.loading {
+    text-align: center;
+    padding: 20px;
+    font-size: 18px;
+    color: #2c7a47;
+}
+
+.points-shop {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 2px dashed #ddd;
+}
+
+.points-shop h3 {
+    color: #ff9800;
+}
+
+#rechargeBtn {
+    background: #f39c12;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.note {
+    font-size: 12px;
+    color: #999;
+    margin-top: 10px;
+}
+
+button {
+    font-family: inherit;
+}
+
+/* تنسيق خاص للنصوص العربية */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap');

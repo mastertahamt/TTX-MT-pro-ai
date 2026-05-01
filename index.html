@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TTX MT Pro | تحويل نص إلى صوت - عربي فصيح</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎙️ TTX MT Pro</h1>
+            <p class="subtitle">تحويل النص العربي الفصيح إلى صوت MP3</p>
+            <div class="user-info">
+                <span>👤 <span id="username"></span></span>
+                <span>⭐ نقاطي: <span id="pointsDisplay">0</span></span>
+                <button id="logoutBtn" class="small-btn">🚪 خروج</button>
+            </div>
+        </header>
+
+        <div class="main-card">
+            <div class="voice-section">
+                <label>🎤 اختر الصوت المناسب:</label>
+                <select id="voiceSelect">
+                    <option value="man">🧔 رجل</option>
+                    <option value="young_man">🧑 شاب</option>
+                    <option value="girl">👧 فتاة</option>
+                    <option value="old_man">👴 رجل عجوز</option>
+                    <option value="wise_man">🧙 رجل حكيم</option>
+                    <option value="old_wise_man">🧓 رجل عجوز حكيم</option>
+                </select>
+            </div>
+
+            <div class="text-section">
+                <label>✍️ النص العربي الفصيح المراد تحويله:</label>
+                <textarea id="textToSpeak" rows="6" placeholder="اكتب النص باللغة العربية الفصحى هنا..."></textarea>
+            </div>
+
+            <div class="stats-section">
+                <div class="stat">📊 عدد الكلمات: <span id="wordCount">0</span></div>
+                <div class="stat">⏱️ المدة المتوقعة: <span id="duration">0</span> ثانية</div>
+                <div class="stat">💎 التكلفة: <span id="cost">0</span> نقطة</div>
+            </div>
+
+            <button id="generateBtn" class="generate-btn">🎧 توليد MP3</button>
+
+            <div id="audioResult" style="display:none;">
+                <audio id="audioPlayer" controls></audio>
+                <a id="downloadLink" download="speech.mp3">📥 تحميل MP3</a>
+            </div>
+
+            <div id="loading" class="loading" style="display:none;">⏳ جاري توليد الصوت...</div>
+        </div>
+
+        <div class="points-shop">
+            <h3>💰 شحن النقاط</h3>
+            <p>1 نقطة = 0.1 دولار | 100 نقطة = 10 دولار | كل 5000 كلمة = 1 نقطة</p>
+            <input type="number" id="pointsAmount" placeholder="عدد النقاط" min="10">
+            <button id="rechargeBtn">💳 شحن عبر Binance</button>
+            <p class="note">سيتم تحويل المبلغ إلى حساب المنصة خلال 24 ساعة</p>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+    <script src="points.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
